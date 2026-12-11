@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+html {
+    box-sizing: border-box;
+    -webkit-text-size-adjust: 100%;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing:inherit
+}
+
+
+* {
+  margin: 0;
+}
+
+
+body {
+  min-height: 100svh;
+  line-height: 1.5;
+  margin:0;
+  padding:0;
+  background-color: var(--background-color);
+  color: var(--primary-color);
+}
+
+a {
+    text-decoration: none;
+    font-family: inherit;
+    color: inherit;
+}
+
+img,
+picture,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font-family: inherit;
+  cursor:pointer;
+}
+
+ul {
+    margin:0;
+    padding:0;
+}
+
+li {
+    list-style-type:none;
+    margin:0;
+    padding:0;
+}
+
+h1, h2, h3, h4 {
+  text-wrap: balance;
+  margin:0;
+  padding:0;
+}
+
+p {
+  text-wrap: pretty;
+  margin:0;
+  padding:0;
+}
+
+:root {
+      color-scheme: dark;
+    --background-color:hsl(0, 0%, 10%);
+    --background-card:hsl(0, 0%, 0%);
+    --primary-color: #f1f1f1;
+    --secondary-color: #bbbbbb;
+    --text-color: #e6e6e6;
+    --text-plan: #dfdfdf;
+    --decorative-color:hsl(0, 70%, 51%);
+    --font-main: 'oswald';
+    --font-secondar: 'roboto', sans-serif;
+    --font-alt: 'inter', sans-serif;
+    --spacing-xs:0.5rem;
+    --spacing-s:1rem;
+    --spacing-m:2rem;
+    --spacing-l:4rem;
+    --spacing-xl:6rem;
+}
+
+.navbar {
+  display: none;          /* hidden by default on phones */
+  flex-direction: column;
+  width: 100%;            /* forces it onto its own row below the logo */
+  list-style: none;
+  padding-block: var(--spacing-xs);
+  padding-inline-start: var(--spacing-m);
+  line-height: 2.5;
+  position: absolute;
+  top: 100%;            /* starts right below the nav bar */
+  left: 0;
+  right: 0;             /* stretches edge to edge */
+  z-index: 10;          /* sits above the hero */
+  background: var(--background-card);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: relative;
+  font-family: var(--font-secondar);
+  padding-block: var(--spacing-xs);
+  padding-inline: var(--spacing-m);
+  background: #070707;
+}
+
+@media (min-width: 768px) {
+  .nav-toggle { display: none; }
+  .navbar {
+    display: flex;
+    flex-direction: row;
+    gap:3rem;
+    width:auto;
+    position: static;   /* back to normal flow on desktop */
+    background-color: transparent;
+}
+
+nav {
+    background: linear-gradient(to right, hsl(from var(--decorative-color) h s 10%) 5%, hsl(0, 0%, 3%) 25%, rgb(8, 8, 8), hsl(0, 0%, 4%) 80%) !important;
+}
+
+.navbar a:not(.logo, .membership) {
+    border-bottom:2px solid transparent;
+    padding-block-end:0.2rem;
+}
+
+.navbar a:not(.logo, .membership):hover{
+    border-bottom:2px solid var(--decorative-color);
+}
+
+.membership {
+    border: 2px solid var(--decorative-color) !important;
+    padding-block: 0.5rem;
+    padding-inline:0.5rem;
+    border-radius:5px;
+    font-weight:600;
+    text-wrap: nowrap;
+}
+
+.membership:hover {
+    color:var(--text-color) !important;
+}
+}

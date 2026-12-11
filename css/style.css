@@ -1,0 +1,341 @@
+
+.hero {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align: center;
+    min-height: 80svh;
+    background:
+    linear-gradient(rgb(0 0 0 / .6), rgb(0 0 0 / .8)),
+    url("../assets/header.avif") 20% center / cover;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    text-wrap: balance;
+    margin:0;
+    font-style: italic;
+     font-family: 'Oswald';
+     margin-block-end:1rem;
+}
+
+
+.para {
+    line-height: 1.8;
+    color:hsl(from var(--secondary-color) h s 80%);
+    font-family: 'inter';
+    margin-block-end:3rem;
+    width:40ch;
+}
+
+ .color {
+    color: var(--decorative-color);
+    text-shadow: 3px 0 1px rgb(221, 221, 221);
+}
+
+.hero_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 25% center; /* phone: focus on the man */
+}
+
+.cta {
+    display:flex;
+    flex-direction: column;
+    gap:1.5rem;
+}
+
+.cta button {
+    padding-block: var(--spacing-s);
+    padding-inline: var(--spacing-m);
+    border-radius: 5px;
+    border:none;
+    font-family: 'oswald';
+    font-size:1rem;
+    font-weight:600;
+}
+
+.start {
+    background-color: var(--decorative-color);
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+.explore {
+    cursor: pointer;
+}
+
+.plans-section {
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../assets/plans-bg.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-block-start: var(--spacing-m);
+}
+
+.heading-section {
+    display:flex;
+    flex-direction: column;
+    text-align:center;
+    align-items:center;
+    
+}
+
+.billing-toggle {
+    background-color: #000;
+    border-radius: 5px;
+    text-wrap: nowrap;
+    height:fit-content;
+    margin-block-end: var(--spacing-m);
+}
+
+.billing-toggle .active {
+    background-color: var(--decorative-color);
+    border-radius: 5px;
+}
+
+.billing-toggle button:hover {
+    background-color: var(--decorative-color);
+    cursor: pointer;
+    border-radius: 5px;
+    color: var(--text-color);
+}
+
+
+
+.billing-toggle button {
+    background-color:inherit;
+    color: var(--text-color);
+    border:none;
+    font-family: 'inter';
+    padding-block: var(--spacing-s);
+    padding-inline: var(--spacing-xs);
+    border-radius:10px;
+    cursor: pointer;
+}
+
+.billing-toggle button:active {
+  scale: 0.96;
+}
+
+.plans {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: var(--spacing-m);
+    width:80%;
+    margin-inline: auto;
+}
+
+.plan-heading h1 {
+    font-size:2rem;
+    margin-block-end: var(--spacing-s);
+    font-family: var(--font-main);
+}
+
+.plan-heading p {
+    font-family: 'roboto';
+    margin-block-end: var(--spacing-m);
+}
+
+.plan-name {
+    font-weight:900;
+    font-size:1.6rem;
+}
+
+.heading-color {
+    color: var(--decorative-color);
+    text-shadow: 3px 0 1px rgb(219, 219, 219);
+}
+
+.plan {
+    background-color: var(--background-card);
+    display:flex;
+    flex-direction:column;
+    gap: var(--spacing-s);
+    padding-block: var(--spacing-m);
+    padding-inline: var(--spacing-m);
+    border-radius: 10px;
+    color: var(--text-plan);
+    font-family: var(--font-main);
+}
+
+.currency, .amount {
+    font-size: 3rem;
+    color: var(--decorative-color);
+    font-weight:800;
+    font-family: var(--font-alt);
+}
+
+.plan-desc {
+    color: var(--secondary-color);
+    line-height:0;
+    margin-block-end: var(--spacing-s);
+    font-size:0.9rem;
+}
+.enroll-btn {
+    background-color: var(--decorative-color);
+    border:none;
+    padding-block: var(--spacing-s);
+    border-radius: 5px;
+    color: var(--text-color);
+    font-weight:600;
+    font-family: var(--font-alt);
+}
+
+.features-section h3 {
+    margin-block-end: var(--spacing-s);
+}
+
+.features-section li:not(li:last-child) {
+    padding-block-end: var(--spacing-xs);
+}
+
+.plans-section {
+    margin-block-end: var(--spacing-m);
+}
+
+
+/* -- navbar section -- */
+
+
+.logo {
+    color: var(--decorative-color);
+}
+
+.fa-dumbbell {
+    transition: transform 0.2s ease-in-out;
+}
+
+.logo:hover .fa-dumbbell {
+    transform: rotate(180deg);
+}
+
+
+a:not(.logo):hover {
+    color: var(--decorative-color);
+}
+
+
+
+/* when the button says aria-expanded="true", show the list */
+.nav-toggle[aria-expanded="true"] + .navbar {
+  display: flex;
+}
+
+.feature-list li::before {
+  font-family: "Font Awesome 7 Free"; /* Must declare the font */
+  font-weight: 900; /* Solid icons require this weight */
+  content: "\f44b"; /* The unicode from the top right */
+  color: hsl(from var(--secondary-color) h s 40%);
+  margin-right: 10px;
+}
+
+@media (min-width: 768px) {
+  
+.hero {
+    min-height:95svh;
+    box-shadow: 0 20px 80px 80px var(--background-card);
+    margin-bottom:0;
+}
+
+.logo {
+    font-size:2rem;
+    color:hsl(from var(--secondary-color) h s 50%);
+    font-weight:800;
+}
+
+.fa-dumbbell {
+    color: var(--decorative-color);
+    transform: rotate(90deg)
+}
+
+.hero h1 {
+    font-size: clamp(3.5rem,5vw,4.5rem);
+}
+
+.para {
+    width:60ch;
+    text-wrap: pretty;
+    color: var(--secondary-color);
+    line-height: 2;
+    font-family: var(--font-secondar);
+}
+
+/* .plan-heading {
+    background: linear-gradient(to bottom, rgb(51, 51, 51), rgb(148, 148, 148), #050505, var(--background-color));
+    padding-inline: var(--spacing-s);
+    border-radius:5px;
+} */
+
+.plans-section {
+    margin-inline:5rem;
+    min-height:100svh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin:0;
+}
+.plan-heading h1 {
+    font-size:2.5rem;
+}
+
+.plan-heading p {
+    width: 50ch;
+    color: var(--secondary-color);
+}
+
+.heading-section {
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    gap:20.5rem;
+}
+.plans {
+    grid-template-columns: repeat(3,300px);
+    width:100%;
+    justify-items: center;
+    place-items: center;
+    place-content: center;
+}
+
+.highlighted {
+    outline: 2px solid var(--decorative-color);
+    scale: 1.04;
+    box-shadow: 0px 4px 0 0 var(--decorative-color), 
+    0px -4px 0 0 var(--decorative-color);
+}
+
+.billing-toggle  {
+    background-color: hsl(from var(--decorative-color) h 0% 0%);
+    align-self: flex-end;
+}
+
+.billing-toggle button {
+   color:#FFF;
+    font-weight:600;
+    padding-block: 1rem;
+    padding-inline:1rem;
+}
+
+.basic:hover {
+    scale:1.05;
+}
+
+.elite:hover {
+    scale:1.05;
+}
+
+.highlighted:hover{
+    scale:1.15;
+}
+
+:is(.highlighted, .basic, .elite){
+    transition: scale 0.2s ease-in-out;
+}
+}
