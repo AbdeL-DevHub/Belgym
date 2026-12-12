@@ -133,6 +133,7 @@ p {
 }
 
 nav {
+    background: url("../assets/bg-bw.webp") !important;
     background: linear-gradient(to right, hsl(from var(--decorative-color) h s 10%) 5%, hsl(0, 0%, 3%) 25%, rgb(8, 8, 8), hsl(0, 0%, 4%) 80%) !important;
 }
 
