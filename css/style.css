@@ -7,12 +7,12 @@
     text-align: center;
     min-height: 100svh;
     background:
-    linear-gradient(rgb(0 0 0 / .6), rgb(0 0 0 / .8)),
-    url("../assets/header.avif") 20% center / cover;
+    linear-gradient(rgb(0 0 0 / .1), rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.2), rgb(0 0 0 / 0.2)),
+    url("../assets/header.webp")  5% center / cover;
 }
 
 .hero h1 {
-    font-size: 2.5rem;
+    font-size: clamp(3rem,5vw,5rem);
     text-wrap: balance;
     margin:0;
     font-style: italic;
@@ -21,9 +21,9 @@
 }
 
 
-.para {
+#para {
     line-height: 1.8;
-    color:hsl(from var(--secondary-color) h s 80%);
+    color:hsl(from var(--secondary-color) h s 85%);
     font-family: 'inter';
     margin-block-end:3rem;
     max-width: 60ch;
@@ -40,7 +40,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 25% center; /* phone: focus on the man */
+  object-position:  center; 
 }
 
 .cta {
@@ -53,7 +53,6 @@
     padding-block: var(--spacing-s);
     padding-inline: var(--spacing-m);
     border-radius: 5px;
-    border:none;
     font-family: 'oswald';
     font-size:1rem;
     font-weight:600;
@@ -63,10 +62,15 @@
     background-color: var(--decorative-color);
     color: var(--text-color);
     cursor: pointer;
+    border: none;
 }
 
 .explore {
     cursor: pointer;
+    background-color: transparent;
+    border: 2px solid white ;
+    -webkit-backdrop-filter: blur(3px);
+    backdrop-filter: blur(3px);
 }
 
 .plans-section {
@@ -243,11 +247,12 @@ a:not(.logo):hover {
     min-height:95svh;
     box-shadow: 0 20px 80px 80px var(--background-card);
     margin-bottom:0;
+    border-bottom: 1px solid var(--decorative-color);
 }
 
 .logo {
-    font-size:2rem;
-    color:hsl(from var(--secondary-color) h s 50%);
+    font-size:var(--font-s-m);
+    color:hsl(from var(--secondary-color) h s 80%);
     font-weight:800;
 }
 
@@ -257,15 +262,20 @@ a:not(.logo):hover {
 }
 
 .hero h1 {
-    font-size: clamp(3.5rem,5vw,4.5rem);
+    font-size: clamp(4rem,5vw,5rem);
 }
 
 .para {
-    min-width: 65ch;
+    min-width: 70ch;
     text-wrap: pretty;
     color: var(--secondary-color);
     line-height: 2;
     font-family: var(--font-secondar);
+    font-size: calc(var(--font-s-m) - 0.3rem);
+}
+
+.para-next {
+    display: block;
 }
 
 /* .plan-heading {
@@ -283,6 +293,7 @@ a:not(.logo):hover {
     margin:0;
     background: linear-gradient(rgba(0, 0, 0, 0.8) 30%,rgba(0, 0, 0, 0.5) 70%, rgba(0, 0, 0,0.2) 90%), url("../assets/bg-bw.webp");
     background-position: bottom right;
+    border-bottom: 1px solid var(--decorative-color);
 }
 .plan-heading h1 {
     font-size:2.5rem;
